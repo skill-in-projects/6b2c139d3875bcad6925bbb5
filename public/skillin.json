@@ -1,7 +1,8 @@
 {
   "name": "Policy Desk",
-  "brief": "Policy Desk helps support and warehouse staff at an online store find the rules for returns, refunds and backorders. Staff add policy documents, which are split into chunks and can be searched by meaning. The main screen is the Policy Library, where documents and their chunks are shown.",
+  "brief": "Policy Desk helps support and warehouse staff at an online store find the rules for returns, refunds and backorders. Staff add policy documents, which are split into chunks and can be searched by meaning. The main screens are the Policy Library, where documents and their chunks are shown, and the Ask page, where a question gets its sources or no good source.",
   "pages": [
-    { "name": "Policy Library", "path": "/" }
+    { "name": "Policy Library", "path": "/" },
+    { "name": "Ask", "path": "/#/ask" }
   ]
 }

@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { api, ApiError } from '../api.js'
+import Header from '../components/Header.jsx'
 
 function toMessage(error) {
   return error instanceof ApiError ? error.message : 'Could not reach the app. Please try again.'
@@ -93,9 +94,7 @@ export default function PolicyLibrary() {
 
   return (
     <div className="pd-app">
-      <header className="pd-header">
-        <span className="pd-brand">Policy Desk</span>
-      </header>
+      <Header />
 
       <main className="pd-main">
         <h1>Policy Library</h1>

@@ -12,6 +12,55 @@ body {
   background: #15803d;
   color: #fff;
   padding: 14px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pd-nav {
+  display: flex;
+  gap: 18px;
+}
+
+.pd-nav a {
+  color: #dcfce7;
+}
+
+.pd-nav a:hover {
+  color: #fff;
+}
+
+.pd-nosource {
+  background: #fef9c3;
+  color: #713f12;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-weight: 600;
+}
+
+.pd-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.pd-table th,
+.pd-table td {
+  border-top: 1px solid #dcfce7;
+  padding: 8px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.pd-table-chunks {
+  margin: 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 4px;
+}
+
+.pd-table-chunks .is-below {
+  color: #9ca3af;
 }
 
 .pd-brand {
