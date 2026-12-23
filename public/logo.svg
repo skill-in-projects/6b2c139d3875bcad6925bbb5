@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="14" fill="#15803d"/>
+  <path d="M16 14h22l10 10v26H16z" fill="#dcfce7"/>
+  <path d="M38 14v10h10" fill="#86efac"/>
+  <text x="32" y="46" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#14532d">PD</text>
+</svg>
